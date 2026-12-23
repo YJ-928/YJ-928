@@ -131,6 +131,15 @@
     {
       "kind": "issue",
       "repo": "zigflow/zigflow",
+      "number": 679,
+      "title": "CloudEvents are built for every task even when no client is configured",
+      "url": "https://github.com/zigflow/zigflow/issues/679",
+      "state": "OPEN",
+      "createdAt": "2026-12-23T10:09:10Z"
+    },
+    {
+      "kind": "issue",
+      "repo": "zigflow/zigflow",
       "number": 608,
       "title": "run.workflow.input is ignored: the child workflow receives the parent's input",
       "url": "https://github.com/zigflow/zigflow/issues/608",

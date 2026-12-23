@@ -4,7 +4,7 @@ A record of my work on open-source projects. Maintainer of [zigflow/zigflow](htt
 
 Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-contributions-ledger).
 
-**15 merged pull requests** across **2 repositories**, and **3 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
+**15 merged pull requests** across **2 repositories**, and **4 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
 
 ## [zigflow/zigflow](https://github.com/zigflow/zigflow)
 
@@ -31,6 +31,7 @@ Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-cont
 
 | Issue | Opened | Title | Outcome |
 |---|---|---|---|
+| [#679](https://github.com/zigflow/zigflow/issues/679) | 2026-12-23 | CloudEvents are built for every task even when no client is configured | Open |
 | [#608](https://github.com/zigflow/zigflow/issues/608) | 2026-09-29 | run.workflow.input is ignored: the child workflow receives the parent's input | Completed 2026-09-30 |
 | [#587](https://github.com/zigflow/zigflow/issues/587) | 2026-09-17 | Cancelling a workflow does not stop it: remaining tasks run and it completes | Completed 2026-09-17 |
 | [#493](https://github.com/zigflow/zigflow/issues/493) | 2026-06-21 | DoTaskBuilder incorrectly drops sibling DoTask after ForTask causing "next target specified but not found" | Closed as not planned |
