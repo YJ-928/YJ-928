@@ -34,7 +34,7 @@ async data layers, streaming pipelines, and the compilers and schedulers underne
 - **[#591](https://github.com/zigflow/zigflow/pull/591): cancelling a workflow now stops it.** A fork waits for its branches to be cancelled instead of returning while they keep running.
 
 <!-- oss-contributions-ledger:start -->
-**15 merged pull requests** across **2 repositories**, and **4 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
+**15 merged pull requests** across **3 repositories**, and **6 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
 
 Latest merged:
 

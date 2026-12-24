@@ -2,6 +2,15 @@
   "user": "YJ-928",
   "entries": [
     {
+      "kind": "issue",
+      "repo": "temporalio/sdk-go",
+      "number": 3044,
+      "title": "External Storage: side effect, local activity and memo payloads over the size limit fail with TMPRL1103 since v1.43.0",
+      "url": "https://github.com/temporalio/sdk-go/issues/3044",
+      "state": "OPEN",
+      "createdAt": "2026-12-24T05:39:01Z"
+    },
+    {
       "kind": "pull_request",
       "repo": "zigflow/schema",
       "number": 22,
@@ -131,6 +140,15 @@
     {
       "kind": "issue",
       "repo": "zigflow/zigflow",
+      "number": 681,
+      "title": "e2e: RustFS 1.1.0 rejects the external storage test's secret",
+      "url": "https://github.com/zigflow/zigflow/issues/681",
+      "state": "OPEN",
+      "createdAt": "2026-12-24T05:39:47Z"
+    },
+    {
+      "kind": "issue",
+      "repo": "zigflow/zigflow",
       "number": 679,
       "title": "CloudEvents are built for every task even when no client is configured",
       "url": "https://github.com/zigflow/zigflow/issues/679",
@@ -169,6 +187,36 @@
       "stateReason": "NOT_PLANNED",
       "createdAt": "2026-06-21T12:35:00Z",
       "closedAt": "2026-06-22T21:02:00Z"
+    },
+    {
+      "kind": "pull_request",
+      "repo": "zigflow/zigflow",
+      "number": 682,
+      "title": "fix(e2e): use a RustFS secret of 8 characters",
+      "url": "https://github.com/zigflow/zigflow/pull/682",
+      "state": "OPEN",
+      "createdAt": "2026-12-24T05:49:40Z",
+      "fixes": [
+        {
+          "number": 681,
+          "url": "https://github.com/zigflow/zigflow/issues/681"
+        }
+      ]
+    },
+    {
+      "kind": "pull_request",
+      "repo": "zigflow/zigflow",
+      "number": 680,
+      "title": "fix(cloudevents): don't build events when no client is enabled",
+      "url": "https://github.com/zigflow/zigflow/pull/680",
+      "state": "OPEN",
+      "createdAt": "2026-12-23T11:29:12Z",
+      "fixes": [
+        {
+          "number": 679,
+          "url": "https://github.com/zigflow/zigflow/issues/679"
+        }
+      ]
     },
     {
       "kind": "pull_request",

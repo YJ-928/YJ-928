@@ -4,7 +4,7 @@ A record of my work on open-source projects. Maintainer of [zigflow/zigflow](htt
 
 Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-contributions-ledger).
 
-**15 merged pull requests** across **2 repositories**, and **4 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
+**15 merged pull requests** across **3 repositories**, and **6 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
 
 ## [zigflow/zigflow](https://github.com/zigflow/zigflow)
 
@@ -12,6 +12,8 @@ Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-cont
 
 | PR | Status | Title | Fixes |
 |---|---|---|---|
+| [#682](https://github.com/zigflow/zigflow/pull/682) | Open | fix(e2e): use a RustFS secret of 8 characters | [#681](https://github.com/zigflow/zigflow/issues/681) |
+| [#680](https://github.com/zigflow/zigflow/pull/680) | Open | fix(cloudevents): don't build events when no client is enabled | [#679](https://github.com/zigflow/zigflow/issues/679) |
 | [#657](https://github.com/zigflow/zigflow/pull/657) | Merged 2026-11-11 | ci: run the pr review job on ubuntu-24.04 |  |
 | [#644](https://github.com/zigflow/zigflow/pull/644) | Merged 2026-11-09 | feat: add scheduleWorkflowType and deprecate scheduleWorkflowName | [#617](https://github.com/zigflow/zigflow/issues/617) |
 | [#638](https://github.com/zigflow/zigflow/pull/638) | Merged 2026-10-23 | fix(tasks)!: set the error instance to a JSON Pointer to the task | [#629](https://github.com/zigflow/zigflow/issues/629) |
@@ -31,6 +33,7 @@ Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-cont
 
 | Issue | Opened | Title | Outcome |
 |---|---|---|---|
+| [#681](https://github.com/zigflow/zigflow/issues/681) | 2026-12-24 | e2e: RustFS 1.1.0 rejects the external storage test's secret | Open |
 | [#679](https://github.com/zigflow/zigflow/issues/679) | 2026-12-23 | CloudEvents are built for every task even when no client is configured | Open |
 | [#608](https://github.com/zigflow/zigflow/issues/608) | 2026-09-29 | run.workflow.input is ignored: the child workflow receives the parent's input | Completed 2026-09-30 |
 | [#587](https://github.com/zigflow/zigflow/issues/587) | 2026-09-17 | Cancelling a workflow does not stop it: remaining tasks run and it completes | Completed 2026-09-17 |
@@ -72,3 +75,11 @@ Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-cont
 | PR | Author | Title | Status |
 |---|---|---|---|
 | [#25](https://github.com/zigflow/schema/pull/25) | [@SGunner2014](https://github.com/SGunner2014) | feat: Add optional task queue prop to RunWorkflow | Merged 2026-11-03 |
+
+## [temporalio/sdk-go](https://github.com/temporalio/sdk-go)
+
+### Issues reported
+
+| Issue | Opened | Title | Outcome |
+|---|---|---|---|
+| [#3044](https://github.com/temporalio/sdk-go/issues/3044) | 2026-12-24 | External Storage: side effect, local activity and memo payloads over the size limit fail with TMPRL1103 since v1.43.0 | Open |
