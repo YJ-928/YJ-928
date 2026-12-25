@@ -143,8 +143,10 @@
       "number": 681,
       "title": "e2e: RustFS 1.1.0 rejects the external storage test's secret",
       "url": "https://github.com/zigflow/zigflow/issues/681",
-      "state": "OPEN",
-      "createdAt": "2026-12-24T05:39:47Z"
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "createdAt": "2026-12-24T05:39:47Z",
+      "closedAt": "2026-12-24T16:48:30Z"
     },
     {
       "kind": "issue",
@@ -152,8 +154,10 @@
       "number": 679,
       "title": "CloudEvents are built for every task even when no client is configured",
       "url": "https://github.com/zigflow/zigflow/issues/679",
-      "state": "OPEN",
-      "createdAt": "2026-12-23T10:09:10Z"
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "createdAt": "2026-12-23T10:09:10Z",
+      "closedAt": "2026-12-24T16:49:13Z"
     },
     {
       "kind": "issue",
@@ -194,8 +198,9 @@
       "number": 682,
       "title": "fix(e2e): use a RustFS secret of 8 characters",
       "url": "https://github.com/zigflow/zigflow/pull/682",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-12-24T05:49:40Z",
+      "closedAt": "2026-12-24T16:48:29Z",
       "fixes": [
         {
           "number": 681,
@@ -209,8 +214,9 @@
       "number": 680,
       "title": "fix(cloudevents): don't build events when no client is enabled",
       "url": "https://github.com/zigflow/zigflow/pull/680",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-12-23T11:29:12Z",
+      "closedAt": "2026-12-24T16:49:12Z",
       "fixes": [
         {
           "number": 679,

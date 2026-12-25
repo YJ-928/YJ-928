@@ -34,13 +34,13 @@ async data layers, streaming pipelines, and the compilers and schedulers underne
 - **[#591](https://github.com/zigflow/zigflow/pull/591): cancelling a workflow now stops it.** A fork waits for its branches to be cancelled instead of returning while they keep running.
 
 <!-- oss-contributions-ledger:start -->
-**15 merged pull requests** across **3 repositories**, and **6 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
+**17 merged pull requests** across **3 repositories**, and **6 issues** reported. Took part in **10 discussions**. Reviewed **4 pull requests**.
 
 Latest merged:
 
+- [zigflow/zigflow#680](https://github.com/zigflow/zigflow/pull/680): fix(cloudevents): don't build events when no client is enabled (2026-12-24)
+- [zigflow/zigflow#682](https://github.com/zigflow/zigflow/pull/682): fix(e2e): use a RustFS secret of 8 characters (2026-12-24)
 - [zigflow/zigflow#657](https://github.com/zigflow/zigflow/pull/657): ci: run the pr review job on ubuntu-24.04 (2026-11-11)
-- [zigflow/zigflow#644](https://github.com/zigflow/zigflow/pull/644): feat: add scheduleWorkflowType and deprecate scheduleWorkflowName (2026-11-09)
-- [zigflow/schema#22](https://github.com/zigflow/schema/pull/22): feat: add scheduleWorkflowType and deprecate scheduleWorkflowName (2026-10-28)
 <!-- oss-contributions-ledger:end -->
 
 Full record: [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
