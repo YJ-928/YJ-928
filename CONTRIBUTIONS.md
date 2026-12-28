@@ -12,6 +12,7 @@ Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-cont
 
 | PR | Status | Title | Fixes |
 |---|---|---|---|
+| [#684](https://github.com/zigflow/zigflow/pull/684) | Open | fix(deps): bump golang.org/x/net to v0.64.0 for CVE-2026-97044 |  |
 | [#682](https://github.com/zigflow/zigflow/pull/682) | Merged 2026-12-24 | fix(e2e): use a RustFS secret of 8 characters | [#681](https://github.com/zigflow/zigflow/issues/681) |
 | [#680](https://github.com/zigflow/zigflow/pull/680) | Merged 2026-12-24 | fix(cloudevents): don't build events when no client is enabled | [#679](https://github.com/zigflow/zigflow/issues/679) |
 | [#657](https://github.com/zigflow/zigflow/pull/657) | Merged 2026-11-11 | ci: run the pr review job on ubuntu-24.04 |  |
