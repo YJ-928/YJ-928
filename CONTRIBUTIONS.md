@@ -83,4 +83,4 @@ Generated daily by [oss-contributions-ledger](https://github.com/YJ-928/oss-cont
 
 | Issue | Opened | Title | Outcome |
 |---|---|---|---|
-| [#3044](https://github.com/temporalio/sdk-go/issues/3044) | 2026-12-24 | External Storage: side effect, local activity and memo payloads over the size limit fail with TMPRL1103 since v1.43.0 | Open |
+| [#3044](https://github.com/temporalio/sdk-go/issues/3044) | 2026-12-24 | External Storage: side effect, local activity and memo payloads over the size limit fail with TMPRL1103 since v1.43.0 | Completed 2026-12-29 |

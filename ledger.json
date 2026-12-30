@@ -7,8 +7,10 @@
       "number": 3044,
       "title": "External Storage: side effect, local activity and memo payloads over the size limit fail with TMPRL1103 since v1.43.0",
       "url": "https://github.com/temporalio/sdk-go/issues/3044",
-      "state": "OPEN",
-      "createdAt": "2026-12-24T05:39:01Z"
+      "state": "CLOSED",
+      "stateReason": "COMPLETED",
+      "createdAt": "2026-12-24T05:39:01Z",
+      "closedAt": "2026-12-29T19:51:12Z"
     },
     {
       "kind": "pull_request",
